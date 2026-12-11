@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dra. Tânia Nogueira | Psicóloga em Jundiaí</title>
+<meta name="description" content="Psicóloga clínica em Jundiaí/SP. TCC, DBT, neuropsicologia, mentoria em desenvolvimento pessoal e psicologia parental. Online e presencial. CRP 06/191636.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+:root{--creme:#FBF3EE;--creme2:#F6E7DE;--tinta:#3A2A2E;--rosa:#7A3B47;--rosa2:#9C5563;--dourado:#B08A1E;--linha:#EBD8CE}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',system-ui,sans-serif;background:var(--creme);color:var(--tinta);line-height:1.6}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.15;font-weight:600}
+a{color:inherit;text-decoration:none}
+.btn{display:inline-block;background:var(--rosa);color:#fff;font-weight:700;padding:14px 26px;border-radius:999px;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(122,59,71,.28)}
+.btn.claro{background:#fff;color:var(--rosa)}
+.eyebrow{letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;font-weight:800;color:var(--dourado)}
+header{position:sticky;top:0;background:rgba(251,243,238,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--linha);z-index:50}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:12px;font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:1.05rem;white-space:normal}
+.mono{width:42px;height:42px;border-radius:12px;background:var(--rosa);color:var(--creme);display:flex;align-items:center;justify-content:center;font-size:.95rem;flex:none}
+nav{display:flex;gap:22px;font-weight:600;font-size:.95rem}
+nav a:hover{color:var(--rosa)}
+.menu-btn{display:none;background:none;border:1px solid var(--linha);border-radius:10px;padding:8px 14px;font:inherit;font-weight:700;cursor:pointer}
+.hero{background:radial-gradient(900px 500px at 85% -10%,#F3DCD2,transparent),var(--creme);padding:64px 0 56px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.1rem,4.6vw,3.4rem);margin:14px 0 18px}
+.hero h1 em{font-style:normal;color:var(--rosa)}
+.lead{font-size:1.12rem;color:#5C474C;max-width:34rem}
+.provas{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0}
+.provas span{border:1px solid var(--linha);background:#fff;border-radius:999px;padding:7px 14px;font-size:.88rem;font-weight:700}
+.hero-foto{position:relative;max-width:440px;margin:0 auto;width:100%}
+.hero-foto .arco{position:absolute;inset:6% 4% 0 4%;border-radius:999px 999px 28px 28px;background:linear-gradient(180deg,var(--rosa2),var(--rosa))}
+.hero-foto .anel{position:absolute;inset:2.5% 0 0 0;border-radius:999px 999px 32px 32px;border:2px solid var(--dourado);opacity:.55;pointer-events:none}
+.hero-foto img{position:relative;display:block;width:100%;height:auto;filter:drop-shadow(0 24px 34px rgba(0,0,0,.28))}
+.faixa{background:var(--rosa);color:var(--creme);padding:34px 0}
+.faixa .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center}
+.faixa p{font-family:'Fraunces',Georgia,serif;font-size:1.35rem;line-height:1.35}
+section{padding:72px 0}
+.sec-head{max-width:42rem;margin-bottom:38px}
+.sec-head h2{font-size:clamp(1.7rem,3.4vw,2.4rem);margin:10px 0 12px}
+.sec-head p{color:#5C474C}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fff;border:1px solid var(--linha);border-radius:20px;padding:28px;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(58,42,46,.1)}
+.card h3{font-size:1.2rem;margin-bottom:10px;color:var(--rosa)}
+.areas{border-top:1px solid var(--linha)}
+.area{display:grid;grid-template-columns:64px 1fr 1.2fr;gap:20px;padding:26px 0;border-bottom:1px solid var(--linha);align-items:baseline}
+.area .num{font-family:'Fraunces',Georgia,serif;color:var(--dourado);font-size:1.1rem}
+.area h3{font-size:1.3rem}
+.area p{color:#5C474C}
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.passo{background:var(--creme2);border-radius:20px;padding:28px}
+.passo b{display:block;font-family:'Fraunces',Georgia,serif;font-size:1.15rem;color:var(--rosa);margin-bottom:8px}
+.sobre-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
+.sobre-foto{border-radius:999px 999px 28px 28px;overflow:hidden;box-shadow:0 24px 44px rgba(58,42,46,.18)}
+.sobre-foto img{display:block;width:100%;height:auto}
+.check{list-style:none;margin:22px 0;display:grid;gap:12px}
+.check li{padding-left:30px;position:relative;font-weight:600}
+.check li::before{content:"✓";position:absolute;left:0;color:var(--rosa);font-weight:800}
+.dif{background:var(--rosa);color:var(--creme)}
+.dif .card{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:var(--creme)}
+.dif .card h3{color:#E9C96B}
+.cta{text-align:center}
+.cta h2{font-size:clamp(1.8rem,3.6vw,2.6rem);margin-bottom:14px}
+.cta p{color:#5C474C;max-width:36rem;margin:0 auto 28px}
+.contato-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+form{display:grid;gap:14px}
+label{font-weight:700;font-size:.92rem;display:grid;gap:6px}
+input,select,textarea{font:inherit;padding:13px 15px;border:1px solid var(--linha);border-radius:12px;background:#fff;width:100%}
+textarea{min-height:110px;resize:vertical}
+button.btn{border:none;cursor:pointer;font:inherit}
+.info{display:grid;gap:16px;align-content:start}
+.info div{background:#fff;border:1px solid var(--linha);border-radius:16px;padding:20px}
+.info b{display:block;color:var(--rosa);margin-bottom:4px}
+footer{background:#40242B;color:#EAD9DC;padding:40px 0;font-size:.92rem}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.flutua{position:fixed;right:18px;bottom:18px;background:#25D366;color:#fff;font-weight:800;padding:14px 20px;border-radius:999px;box-shadow:0 14px 30px rgba(0,0,0,.25);z-index:60}
+.js .reveal,.js .reveal-grupo>*{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.22,.61,.36,1)}
+.js .reveal.visivel,.js .reveal-grupo.visivel>*{opacity:1;transform:none}
+.js .reveal-grupo.visivel>*:nth-child(2){transition-delay:.09s}
+.js .reveal-grupo.visivel>*:nth-child(3){transition-delay:.18s}
+.js .reveal-grupo.visivel>*:nth-child(4){transition-delay:.27s}
+.js .reveal-grupo.visivel>*:nth-child(5){transition-delay:.36s}
+@media (prefers-reduced-motion:reduce){.js .reveal,.js .reveal-grupo>*{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media(max-width:860px){
+ nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--creme);flex-direction:column;padding:18px 22px;border-bottom:1px solid var(--linha)}
+ nav.aberto{display:flex}
+ .menu-btn{display:block}
+ .hero-grid,.sobre-grid,.contato-grid,.faixa .wrap{grid-template-columns:1fr}
+ .cards,.passos{grid-template-columns:1fr}
+ .area{grid-template-columns:44px 1fr}
+ .area p{grid-column:2}
+ section{padding:52px 0}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap hd">
+  <a class="brand" href="#"><span class="mono">TN</span><span>Dra. Tânia Nogueira</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">Menu</button>
+  <nav id="nav">
+   <a href="#atendimento">Atendimento</a>
+   <a href="#sobre">Sobre</a>
+   <a href="#contato">Contato</a>
+   <a href="https://wa.me/5511999577306?text=Ol%C3%A1%2C%20Dra.%20T%C3%A2nia!%20Vim%20pelo%20seu%20site%20e%20quero%20saber%20mais%20sobre%20o%20atendimento.">Falar no WhatsApp</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero">
+ <div class="wrap hero-grid">
+  <div class="reveal">
+   <p class="eyebrow">Psicologia clínica em Jundiaí/SP</p>
+   <h1>Autoconhecimento, equilíbrio e <em>autonomia</em> para a sua vida.</h1>
+   <p class="lead">Cuidado integral para a sua saúde mental, emocional e bem-estar, com apoio profissional e humanizado, online ou presencial em Jundiaí.</p>
+   <div class="provas">
+    <span>CRP 06/191636</span>
+    <span>TCC e DBT</span>
+    <span>Online e presencial em Jundiaí</span>
+    <span>Avaliação 5,0 no Doctoralia</span>
+   </div>
+   <a class="btn" href="https://wa.me/5511999577306?text=Ol%C3%A1%2C%20Dra.%20T%C3%A2nia!%20Vim%20pelo%20seu%20site%20e%20quero%20agendar%20uma%20conversa.">Conversar no WhatsApp</a>
+  </div>
+  <div class="hero-foto reveal">
+   <div class="arco" aria-hidden="true"></div>
+   <div class="anel" aria-hidden="true"></div>
+   <img src="foto-recortada.svg" alt="Dra. Tânia Nogueira, psicóloga em Jundiaí" width="720" height="960">
+  </div>
+ </div>
+</section>
+
+<div class="faixa">
+ <div class="wrap reveal">
+  <p>Cuidar da sua mente também é um ato de amor. Acolhimento, respeito, escuta ativa, ciência e empatia.</p>
+  <div><a class="btn claro" href="https://wa.me/5511999577306?text=Ol%C3%A1%2C%20Dra.%20T%C3%A2nia!%20Quero%20conversar%20sobre%20come%C3%A7ar%20a%20terapia.">Começar a conversa</a></div>
+ </div>
+</div>
+
+<section id="atendimento">
+ <div class="wrap">
+  <div class="sec-head reveal">
+   <p class="eyebrow">Áreas de atuação</p>
+   <h2>Como a Dra. Tânia pode ajudar você</h2>
+   <p>Atendimento particular, com abordagens baseadas em evidências e um olhar integral para a sua história.</p>
+  </div>
+  <div class="areas reveal-grupo">
+   <div class="area"><span class="num">01</span><h3>TCC</h3><p>Terapia Cognitivo-Comportamental para entender e transformar padrões de pensamento e comportamento.</p></div>
+   <div class="area"><span class="num">02</span><h3>DBT</h3><p>Terapia Comportamental Dialética para lidar com emoções intensas e construir relações mais estáveis.</p></div>
+   <div class="area"><span class="num">03</span><h3>Neuropsicologia</h3><p>Olhar para as funções cognitivas e para a relação entre cérebro, comportamento e emoções.</p></div>
+   <div class="area"><span class="num">04</span><h3>Mentoria em desenvolvimento pessoal</h3><p>Acompanhamento para metas, autoconhecimento e crescimento pessoal com direção e constância.</p></div>
+   <div class="area"><span class="num">05</span><h3>Psicologia parental</h3><p>Apoio para mães, pais e cuidadores nos desafios de educar e se relacionar com os filhos.</p></div>
+  </div>
+ </div>
+</section>
+
+<section style="padding-top:0">
+ <div class="wrap">
+  <div class="sec-head reveal">
+   <p class="eyebrow">Como funciona</p>
+   <h2>Começar é simples</h2>
+  </div>
+  <div class="passos reveal-grupo">
+   <div class="passo"><b>1. Você chama no WhatsApp</b><p>Conte brevemente o que procura e tire suas dúvidas sobre o atendimento.</p></div>
+   <div class="passo"><b>2. Vocês combinam o formato</b><p>Online ou presencial em Jundiaí, no horário que funciona para a sua rotina.</p></div>
+   <div class="passo"><b>3. Primeira conversa</b><p>Um primeiro encontro para conhecer sua história e definir juntos os próximos passos.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="sobre" style="background:#fff">
+ <div class="wrap sobre-grid">
+  <div class="sobre-foto reveal">
+   <img src="foto-tania.svg" alt="Dra. Tânia Nogueira" width="720" height="960">
+  </div>
+  <div class="reveal">
+   <p class="eyebrow">Sobre</p>
+   <h2 style="font-size:clamp(1.7rem,3.4vw,2.4rem);margin:10px 0 14px">Olá, sou a Dra. Tânia Nogueira</h2>
+   <p>Sou psicóloga clínica e atendo online e presencialmente em Jundiaí, com TCC, DBT, neuropsicologia, mentoria em desenvolvimento pessoal e psicologia parental. Meu trabalho é oferecer cuidado integral para a sua saúde mental, emocional e bem-estar.</p>
+   <ul class="check">
+    <li>CRP 06/191636</li>
+    <li>Psicóloga clínica, TCC e DBT</li>
+    <li>Neuropsicologia e psicologia parental</li>
+    <li>Online e presencial em Jundiaí/SP</li>
+    <li>Avaliação 5,0 no Doctoralia</li>
+   </ul>
+   <a class="btn" href="https://wa.me/5511999577306?text=Ol%C3%A1%2C%20Dra.%20T%C3%A2nia!%20Vim%20pelo%20seu%20site%20e%20quero%20saber%20mais%20sobre%20o%20atendimento.">Falar com a Dra. Tânia</a>
+  </div>
+ </div>
+</section>
+
+<section class="dif">
+ <div class="wrap">
+  <div class="sec-head reveal">
+   <p class="eyebrow" style="color:#E9C96B">Diferenciais</p>
+   <h2>Ciência e empatia, no mesmo cuidado</h2>
+  </div>
+  <div class="cards reveal-grupo">
+   <article class="card"><h3>Abordagens com evidência</h3><p>TCC e DBT aplicadas com escuta ativa e respeito ao seu ritmo.</p></article>
+   <article class="card"><h3>Olhar integral</h3><p>Saúde mental, emocional e bem-estar tratados como um todo, não em partes.</p></article>
+   <article class="card"><h3>Online ou presencial</h3><p>Você escolhe o formato que cabe na sua rotina, em Jundiaí ou de onde estiver.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="cta">
+ <div class="wrap reveal">
+  <h2>Pronta para dar o primeiro passo?</h2>
+  <p>Chame no WhatsApp, conte o que você procura e combine o melhor horário para a primeira conversa.</p>
+  <a class="btn" href="https://wa.me/5511999577306?text=Ol%C3%A1%2C%20Dra.%20T%C3%A2nia!%20Quero%20agendar%20uma%20conversa.">Agendar pelo WhatsApp</a>
+ </div>
+</section>
+
+<section id="contato" style="background:#fff;padding-top:64px">
+ <div class="wrap contato-grid">
+  <div class="reveal">
+   <p class="eyebrow">Contato</p>
+   <h2 style="font-size:clamp(1.7rem,3.4vw,2.4rem);margin:10px 0 14px">Envie sua mensagem</h2>
+   <p style="color:#5C474C;margin-bottom:24px">Preencha os campos e a mensagem chega organizada no WhatsApp da Dra. Tânia.</p>
+   <form id="formContato">
+    <label>Seu nome<input name="nome" required placeholder="Como posso te chamar?"></label>
+    <label>Você procura
+     <select name="assunto">
+      <option>Terapia (TCC ou DBT)</option>
+      <option>Neuropsicologia</option>
+      <option>Mentoria em desenvolvimento pessoal</option>
+      <option>Psicologia parental</option>
+      <option>Quero tirar uma dúvida</option>
+     </select>
+    </label>
+    <label>Formato
+     <select name="formato">
+      <option>Online</option>
+      <option>Presencial em Jundiaí</option>
+      <option>Ainda não sei</option>
+     </select>
+    </label>
+    <label>Mensagem<textarea name="mensagem" placeholder="Conte brevemente o que você procura"></textarea></label>
+    <button class="btn" type="submit">Enviar pelo WhatsApp</button>
+   </form>
+  </div>
+  <div class="info reveal">
+   <div><b>WhatsApp</b><a href="https://wa.me/5511999577306">(11) 99957-7306</a></div>
+   <div><b>Instagram</b><a href="https://www.instagram.com/tanianogueira.psicologia/">@tanianogueira.psicologia</a></div>
+   <div><b>Atendimento</b>Online e presencial em Jundiaí/SP</div>
+   <div><b>Registro profissional</b>CRP 06/191636</div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <span>Dra. Tânia Nogueira · Psicóloga clínica · CRP 06/191636 · Jundiaí/SP</span>
+  <span>Desenvolvido por Lume Sites</span>
+ </div>
+</footer>
+
+<a class="flutua" href="https://wa.me/5511999577306?text=Ol%C3%A1%2C%20Dra.%20T%C3%A2nia!%20Vim%20pelo%20seu%20site.">WhatsApp</a>
+
+<script>
+document.getElementById('menuBtn').addEventListener('click',function(){
+ document.getElementById('nav').classList.toggle('aberto');
+});
+document.getElementById('formContato').addEventListener('submit',function(e){
+ e.preventDefault();
+ var f=new FormData(e.target);
+ var texto='Olá, Dra. Tânia! Meu nome é '+f.get('nome')+'. Procuro: '+f.get('assunto')+'. Formato: '+f.get('formato')+'. '+(f.get('mensagem')||'');
+ window.open('https://wa.me/5511999577306?text='+encodeURIComponent(texto),'_blank');
+});
+(function(){
+ var alvos=document.querySelectorAll('.reveal,.reveal-grupo');
+ if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+  alvos.forEach(function(el){el.classList.add('visivel')});return;
+ }
+ var io=new IntersectionObserver(function(entradas){
+  entradas.forEach(function(en){if(en.isIntersecting){en.target.classList.add('visivel');io.unobserve(en.target)}});
+ },{threshold:.15,rootMargin:'0px 0px -40px 0px'});
+ alvos.forEach(function(el){io.observe(el)});
+ setTimeout(function(){alvos.forEach(function(el){el.classList.add('visivel')})},3500);
+})();
+</script>
+</body>
+</html>
